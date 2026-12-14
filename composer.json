@@ -1,6 +1,10 @@
 {
     "name": "mips/jeedom-clicksend",
+    "version": "1.0.0",
     "config": {
+        "platform": {
+            "php": "8.2.0"
+        },
         "optimize-autoloader": true,
         "preferred-install": "dist",
         "sort-packages": true,
@@ -10,5 +14,8 @@
         "php": "^8.2",
         "mips/httpclient": "^2.0",
         "mips/jeedom-tools": "~2.0"
+    },
+    "require-dev": {
+        "psr/log": "^1.1"
     }
 }
