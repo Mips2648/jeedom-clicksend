@@ -13,7 +13,7 @@
     "require": {
         "php": "^8.2",
         "mips/httpclient": "^2.0",
-        "mips/jeedom-tools": "~2.0"
+        "mips/jeedom-tools": "^3.1"
     },
     "require-dev": {
         "psr/log": "^1.1"

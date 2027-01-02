@@ -17,12 +17,18 @@
 
 /* * ***************************Includes********************************* */
 require_once __DIR__  . '/../../../../core/php/core.inc.php';
-require_once __DIR__ . '/../../vendor/autoload.php';
+if (file_exists(__DIR__ . '/../../vendor/autoload.php')) {
+  require_once __DIR__ . '/../../vendor/autoload.php';
+}
+if (!trait_exists('Mips\JeedomTools\BaseDaemonTrait')) {
+  log::add(basename(__FILE__, '.class.php'), 'warning', 'Dépendances composer absentes ou obsolètes');
+  return;
+}
 
 use Mips\Http\HttpClient;
 
 class clicksend extends eqLogic {
-  use MipsEqLogicTrait;
+  use \Mips\JeedomTools\EqLogicTrait;
 
   public static $_encryptConfigKey = array('apikey');
 
