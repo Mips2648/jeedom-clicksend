@@ -63,5 +63,9 @@
         "Supprimer": "Eliminar",
         "Type": "Tipo",
         "Visible": "Visible"
+    },
+    "plugins\/clicksend\/plugin_info\/install.php": {
+        "Pour relancer l\\'installation, désactivez puis réactivez le plugin, ou exécutez en SSH :": "Para reiniciar la instalación, desactiva y vuelve a activar el complemento, o ejecuta lo siguiente mediante SSH:",
+        "Échec de l\\'installation des dépendances composer, consultez le log": "Error al instalar las dependencias de Composer; consulta el registro."
     }
 }
